@@ -201,10 +201,11 @@ else
   echo "SCORE: $OLD_SCORE"
 
   echo -e "\n$hr\nRUN HYPEROPT\n$hr"
-  #Ref: https://www.freqtrade.io/en/stable/hyperopt/#solving-a-mystery
+  #Ref: https://www.freqtrade.io/en/stable/hyperopt
+  freqtrade hyperopt --help && freqtrade list-hyperoptloss
   python user_data/ft_client/test_client/app.py output.txt
   cat user_data/ft_client/test_client/results/output.txt
-  freqtrade hyperopt --help && freqtrade list-hyperoptloss && hyperopt $ID
+  hyperopt $ID
 
   #echo -e "\n$hr\nANALYSIS\n$hr"
   #freqtrade backtesting-analysis --help
@@ -221,11 +222,6 @@ else
 
   echo -e "\n$hr\nAI TRADES\n$hr"
   freqtrade trade --help
-
-  #sed -i "s|your_exchange_key|$ACCESS_API|g" config.json
-  #sed -i "s|your_exchange_secret|$ACCESS_KEY|g" config.json
-  #sed -i "s|your_telegram_chat_id|$MESSAGE_API|g" config.json
-  #sed -i "s|your_telegram_token|$MESSAGE_TOKEN|g" config.json
 
   echo "Starting freqtrade trade..."
   #freqtrade trade --freqaimodel LightGBMRegressor
