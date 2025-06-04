@@ -273,7 +273,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 69664,
+    "disk_usage": 69833,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -393,7 +393,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 145139,
+    "disk_usage": 145475,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -753,7 +753,7 @@
     "total_private_repos": 15,
     "owned_private_repos": 14,
     "private_gists": 0,
-    "disk_usage": 380144,
+    "disk_usage": 380244,
     "collaborators": 2,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -913,7 +913,8 @@
       },
       {
         "name": "feed",
-        "spin": "93 red_3"
+        "spin": "93 red_3",
+        "span": "params"
       },
       {
         "name": "lexer",
@@ -993,7 +994,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 110980,
+    "disk_usage": 111563,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "read",
